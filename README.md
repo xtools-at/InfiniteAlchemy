@@ -1,6 +1,6 @@
 # InfiniteAlchemy
 
-Infinite Craft clone using OpenRouter (Frontend code only, for GitHub Pages)
+Infinite Craft clone using OpenRouter (Frontend code only, for [GitHub Pages](https://xtools-at.github.io/InfiniteAlchemy/))
 
 ## Game Frontend
 
