@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>InfiniteAlchemy - Elemental Crafting &amp; Discovery Game</title>
+    <meta name="description" content="Combine elements on a drag-and-drop canvas to discover endless new concepts in InfiniteAlchemy. Save progress locally and explore cached discoveries." />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="author" content="InfiniteAlchemy" />
+    <meta name="application-name" content="InfiniteAlchemy" />
+    <meta
+      name="keywords"
+      content="InfiniteAlchemy, infinite craft, elemental crafting game, alchemy puzzle, drag and drop crafting, element discovery, browser crafting game"
+    />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="theme-color" content="#111318" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Alchemy" />
+
+    <link rel="canonical" href="https://alchemy.xtools.at/" />
+    <link rel="icon" type="image/svg+xml" href="/InfiniteAlchemy/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/InfiniteAlchemy/favicon-48x48.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/InfiniteAlchemy/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/InfiniteAlchemy/favicon-16x16.png" />
+    <link rel="shortcut icon" href="/InfiniteAlchemy/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/InfiniteAlchemy/apple-touch-icon.png" />
+    <link rel="manifest" href="/InfiniteAlchemy/site.webmanifest" />
+
+    <!-- OpenGraph Social Preview Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="InfiniteAlchemy" />
+    <meta property="og:url" content="https://alchemy.xtools.at/" />
+    <meta property="og:title" content="InfiniteAlchemy - Elemental Crafting &amp; Discovery Game" />
+    <meta property="og:description" content="Combine elements on a drag-and-drop canvas to discover endless new concepts in InfiniteAlchemy. Save progress locally and explore cached discoveries." />
+    <meta property="og:image" content="https://xtools-at.github.io/InfiniteAlchemy/og-preview.jpg?v=2" />
+    <meta property="og:image:secure_url" content="https://xtools-at.github.io/InfiniteAlchemy/og-preview.jpg?v=2" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="InfiniteAlchemy hexagonal stone elemental tiles for Water, Fire, Wind, and Earth converging around a golden celestial discovery tile on a dot-grid canvas"
+    />
+    <meta property="og:image" content="https://xtools-at.github.io/InfiniteAlchemy/og-preview-square.jpg?v=2" />
+    <meta property="og:image:secure_url" content="https://xtools-at.github.io/InfiniteAlchemy/og-preview-square.jpg?v=2" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="600" />
+    <meta property="og:image:height" content="600" />
+    <meta
+      property="og:image:alt"
+      content="InfiniteAlchemy square preview of ceramic Water, Fire, Wind, and Earth tiles surrounding a brushed gold star discovery tile"
+    />
+
+    <!-- Twitter / X Social Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="InfiniteAlchemy - Elemental Crafting &amp; Discovery Game" />
+    <meta name="twitter:description" content="Combine elements on a drag-and-drop canvas to discover endless new concepts in InfiniteAlchemy. Save progress locally and explore cached discoveries." />
+    <meta name="twitter:image" content="https://xtools-at.github.io/InfiniteAlchemy/og-preview.jpg?v=2" />
+    <meta
+      name="twitter:image:alt"
+      content="InfiniteAlchemy hexagonal stone elemental tiles for Water, Fire, Wind, and Earth converging around a golden celestial discovery tile on a dot-grid canvas"
+    />
+
+    <!-- Prevent light/dark theme flash (improves FCP & eliminates visual shift) -->
+    <script>
+      try {
+        var s =
+          localStorage.getItem('infinitealchemy_state_v1') ||
+          localStorage.getItem('aethercraft_state_v1');
+        if (s && JSON.parse(s).darkMode === false) {
+          document.documentElement.classList.remove('dark');
+        } else {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {
+        document.documentElement.classList.add('dark');
+      }
+    </script>
+
+    <!-- Non-blocking Google Fonts for high PageSpeed FCP/LCP -->
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      />
+    </noscript>
+
+    <!-- Schema.org Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://alchemy.xtools.at/#organization",
+            "name": "InfiniteAlchemy",
+            "url": "https://alchemy.xtools.at/",
+            "logo": {
+              "@type": "ImageObject",
+              "@id": "https://alchemy.xtools.at/#logo",
+              "url": "https://xtools-at.github.io/InfiniteAlchemy/pwa-512x512.png",
+              "contentUrl": "https://xtools-at.github.io/InfiniteAlchemy/pwa-512x512.png",
+              "width": 512,
+              "height": 512,
+              "caption": "InfiniteAlchemy"
+            }
+          },
+          {
+            "@type": "ImageObject",
+            "@id": "https://alchemy.xtools.at/#primaryimage",
+            "url": "https://xtools-at.github.io/InfiniteAlchemy/og-preview.jpg?v=2",
+            "contentUrl": "https://xtools-at.github.io/InfiniteAlchemy/og-preview.jpg?v=2",
+            "width": 1200,
+            "height": 630,
+            "caption": "InfiniteAlchemy hexagonal stone elemental tiles for Water, Fire, Wind, and Earth converging around a golden celestial discovery tile"
+          },
+          {
+            "@type": "ImageObject",
+            "@id": "https://alchemy.xtools.at/#squareimage",
+            "url": "https://xtools-at.github.io/InfiniteAlchemy/og-preview-square.jpg?v=2",
+            "contentUrl": "https://xtools-at.github.io/InfiniteAlchemy/og-preview-square.jpg?v=2",
+            "width": 600,
+            "height": 600,
+            "caption": "InfiniteAlchemy square preview of ceramic elemental crafting tiles surrounding a golden discovery star"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://alchemy.xtools.at/#website",
+            "url": "https://alchemy.xtools.at/",
+            "name": "InfiniteAlchemy",
+            "description": "Elemental crafting and discovery game with shared recipe caching, rotating AI models, and automatic browser save persistence.",
+            "publisher": {
+              "@id": "https://alchemy.xtools.at/#organization"
+            },
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://alchemy.xtools.at/#webpage",
+            "url": "https://alchemy.xtools.at/",
+            "name": "InfiniteAlchemy - Elemental Crafting & Discovery Game",
+            "description": "Combine elements on a drag-and-drop canvas to discover endless new concepts in InfiniteAlchemy. Save progress locally and explore cached discoveries.",
+            "isPartOf": {
+              "@id": "https://alchemy.xtools.at/#website"
+            },
+            "about": {
+              "@id": "https://alchemy.xtools.at/#app"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://alchemy.xtools.at/#primaryimage"
+            },
+            "thumbnailUrl": "https://xtools-at.github.io/InfiniteAlchemy/og-preview-square.jpg?v=2",
+            "breadcrumb": {
+              "@id": "https://alchemy.xtools.at/#breadcrumb"
+            },
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": ["WebApplication", "VideoGame"],
+            "@id": "https://alchemy.xtools.at/#app",
+            "name": "InfiniteAlchemy",
+            "alternateName": "InfiniteAlchemy Elemental Discovery",
+            "url": "https://alchemy.xtools.at/",
+            "image": [
+              { "@id": "https://alchemy.xtools.at/#primaryimage" },
+              { "@id": "https://alchemy.xtools.at/#squareimage" }
+            ],
+            "screenshot": {
+              "@id": "https://alchemy.xtools.at/#primaryimage"
+            },
+            "description": "Combine discovered elements on a drag-and-drop canvas to unlock endless new concepts in InfiniteAlchemy, with database-cached recipes and local progress saving.",
+            "applicationCategory": "GameApplication",
+            "applicationSubCategory": "Elemental Crafting Puzzle",
+            "genre": ["Puzzle", "Sandbox", "Crafting"],
+            "operatingSystem": "All",
+            "browserRequirements": "Requires JavaScript. Modern HTML5 browser.",
+            "inLanguage": "en-US",
+            "playMode": "SinglePlayer",
+            "isAccessibleForFree": true,
+            "author": {
+              "@id": "https://alchemy.xtools.at/#organization"
+            },
+            "publisher": {
+              "@id": "https://alchemy.xtools.at/#organization"
+            },
+            "softwareHelp": {
+              "@type": "WebPage",
+              "url": "https://alchemy.xtools.at/about"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock"
+            },
+            "featureList": [
+              "Drag-and-drop, tap-to-combine, and keyboard-accessible elemental crafting canvas with 5-step Undo",
+              "Element Inspector on both canvas tiles and sidebar items with recipe lineage, pinning, and copyable discovery cards",
+              "Optional Daily UTC Challenges and unlimited Random Targets with step tracking, completion streaks, and progressive hints",
+              "Instant lookup for known combinations with rotating AI models and near-duplicate deduplication for brand-new pairs",
+              "Verified JSON save export, restore, and full local progress reset with automatic browser localStorage persistence"
+            ]
+          },
+          {
+            "@type": "HowTo",
+            "@id": "https://alchemy.xtools.at/#howto",
+            "name": "How to Play InfiniteAlchemy",
+            "description": "Start with Water, Fire, Wind, and Earth and combine discovered concepts on the canvas to unlock endless new elements.",
+            "image": {
+              "@id": "https://alchemy.xtools.at/#primaryimage"
+            },
+            "step": [
+              {
+                "@type": "HowToStep",
+                "position": 1,
+                "name": "Place and Combine",
+                "text": "Drag an element from the sidebar onto the canvas or click it to place it near the center, then drop one tile onto another or tap two tiles in sequence to synthesize a new concept."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 2,
+                "name": "Use Canvas Shortcuts and Undo",
+                "text": "Double-click any tile to duplicate it for self-combinations, right-click or drag to the trash to remove it, and use the bottom toolbar or Ctrl+Z / Cmd+Z to undo up to 5 canvas steps, arrange tiles, or clear the canvas."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 3,
+                "name": "Craft with Keyboard Controls",
+                "text": "Tab to any tile and press Enter or Space to select it, then focus a second tile and press Enter to combine them without a mouse. Press D to duplicate, I to inspect recipe lineage, Delete to remove, and Ctrl+Z or Cmd+Z to undo."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 4,
+                "name": "Inspect, Pin, and Back Up Discoveries",
+                "text": "Search and sort your Elements library, toggle Inspect mode on sidebar items or canvas tiles to view Crafted From and Used In lineage, copy discovery cards, pin favorite elements to the top, or export, restore, and reset your local save."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 5,
+                "name": "Take On Optional Crafting Challenges",
+                "text": "Open Challenges in the header to tackle the shared daily UTC target or roll unlimited random targets from craftable database discoveries, with a collapsible canvas tracker, step counter, streak tracking, and optional two-step hints."
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://alchemy.xtools.at/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "InfiniteAlchemy",
+                "item": "https://alchemy.xtools.at/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "About",
+                "item": "https://alchemy.xtools.at/about"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://alchemy.xtools.at/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How do you play InfiniteAlchemy?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Start with Water, Fire, Wind, and Earth. Drag any two elements together on the canvas, tap two tiles in sequence to tap-to-combine, or select two tiles with the keyboard to synthesize a new concept and expand your library."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How is player progress saved in InfiniteAlchemy?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Your personal discoveries, pinned favorites, and challenge stats are automatically saved in browser localStorage between sessions, and you can export, restore, or reset your save at any time via Save and Restore. Newly discovered combinations are stored permanently in the shared database so repeat pairs resolve instantly."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does InfiniteAlchemy generate new combinations?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Known pairs are retrieved directly from the database without calling an AI model. Only brand-new pairs that have never been seen before are sent to a rotating pool of language models, normalized against near-duplicate variants, and saved permanently."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Are there crafting goals or daily challenges in InfiniteAlchemy?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Open Challenges in the header to try the shared daily UTC challenge or roll unlimited random targets from craftable elements in the database. Active goals display in a collapsible canvas widget with step counts, completion streaks, and optional two-step hints."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script type="module" crossorigin src="/InfiniteAlchemy/assets/index-DlFDu1uh.js"></script>
+    <link rel="stylesheet" crossorigin href="/InfiniteAlchemy/assets/index-MOrl4tFa.css">
+      <link rel="preconnect" href="https://alchemy.xtools.at" crossorigin />
+    <link rel="dns-prefetch" href="https://alchemy.xtools.at" />
+  </head>
+  <body class="bg-[#F8F9FB] text-[#111318] dark:bg-[#111318] dark:text-[#F1F3F7] antialiased selection:bg-blue-600/20">
+    <div id="root"></div>
+    <noscript>
+      <div style="padding: 2rem; max-width: 640px; margin: 0 auto; font-family: system-ui, sans-serif;">
+        <h1>InfiniteAlchemy - Elemental Crafting &amp; Discovery Game</h1>
+        <p>JavaScript is required to run the interactive elemental crafting canvas.</p>
+      </div>
+    </noscript>
+  </body>
+</html>
